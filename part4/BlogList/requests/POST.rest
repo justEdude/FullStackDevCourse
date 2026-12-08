@@ -1,0 +1,20 @@
+POST http://localhost:3001/api/blogs
+Content-Type: application/json
+
+{
+  "title": "firstTest",
+  "author": "Yan Krukau",
+  "url": "https://images.pexels.com/photos/7793714/pexels-photo-7793714.jpeg",
+  "likes": 1
+}
+
+###
+POST http://localhost:3001/api/blogs
+Content-Type: application/json
+
+{
+  "title": "new blog",
+  "author": "cottonbro studio",
+  "url": "https://images.pexels.com/photos/8370969/pexels-photo-8370969.jpeg",
+  "likes": 4
+}
