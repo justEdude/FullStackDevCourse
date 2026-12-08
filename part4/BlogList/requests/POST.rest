@@ -18,3 +18,14 @@ Content-Type: application/json
   "url": "https://images.pexels.com/photos/8370969/pexels-photo-8370969.jpeg",
   "likes": 4
 }
+
+###
+POST http://localhost:3001/api/blogs
+Content-Type: application/json
+
+{
+  "title": "refactored posting test",
+  "author": "Andrea Piacquadio",
+  "url": "https://images.pexels.com/photos/3777554/pexels-photo-3777554.jpeg",
+  "likes": 14
+}

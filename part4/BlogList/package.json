@@ -4,7 +4,7 @@
   "description": "Blog List application",
   "main": "index.js",
   "scripts": {
-    "git:update": " cd ../.. && git add part4/BlogList && git commit -m \"config file successfully refactored\" && git push",
+    "git:update": " cd ../.. && git add part4/BlogList && git commit -m \"blog model and blog routes succesfully refactored into model and controller files\" && git push",
     "start": "node index.js",
     "test": "echo \"Error: no test specified\" && exit 1",
     "dev": "node --watch index.js",
