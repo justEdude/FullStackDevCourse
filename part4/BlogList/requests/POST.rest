@@ -29,3 +29,14 @@ Content-Type: application/json
   "url": "https://images.pexels.com/photos/3777554/pexels-photo-3777554.jpeg",
   "likes": 14
 }
+
+###
+POST http://localhost:3001/api/blogs
+Content-Type: application/json
+
+{
+  "title": "refactored index test",
+  "author": "Yan krukau",
+  "url": "https://www.pexels.com/photo/a-tired-man-sitting-at-his-desk-rubbing-his-eyes-8867253/",
+  "likes": 29
+}
