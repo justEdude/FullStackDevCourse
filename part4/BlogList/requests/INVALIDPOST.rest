@@ -8,3 +8,14 @@ Content-Type: application/json
   "url": "no",
   "likes": "no"
 }
+
+###
+POST http://localhost:3001/api/blogs/oeea
+Content-Type: application/json
+
+{
+  "title": "invalid endpoint post",
+  "author": "Danton",
+  "url": "no",
+  "likes": "bad adress"
+}

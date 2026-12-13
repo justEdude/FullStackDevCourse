@@ -26,6 +26,9 @@ app.use(express.json())
 app.use(middleware().morganLog)
 app.use('/api/blogs', BlogRouter)
 
-//app.use(middleware().errorHandler) (again, custom error handler will likely be needed in the future so code is awaiting)
+app.use(middleware().unknownEndpoint)
+
+app.use(middleware().errorHandler)
+
 module.exports = app
 

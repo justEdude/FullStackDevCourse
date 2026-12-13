@@ -5,8 +5,9 @@
     "version": "0.2.0",
     "configurations": [
 
+
         {
-            "command": "node --watch mongo.js",
+            "command": "node --watch index.js",
             "name": "Run npm start",
             "request": "launch",
             "type": "node-terminal"

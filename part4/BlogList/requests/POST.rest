@@ -73,3 +73,25 @@ Content-Type: application/json
   "url": "https://images.pexels.com/photos/40549400/pexels-photo-40549400.jpeg",
   "likes": 321
 }
+
+###
+POST http://localhost:3001/api/blogs
+Content-Type: application/json
+
+{
+  "title": "added invalid endpoint handler",
+  "author": "Sarazh Izmailov",
+  "url": "https://images.pexels.com/photos/17191662/pexels-photo-17191662.jpeg",
+  "likes": 100
+}
+
+###
+POST http://localhost:3001/api/blogs
+Content-Type: application/json
+
+{
+  "title": "refactored morgan",
+  "author": "cottonbro studio",
+  "url": "https://images.pexels.com/photos/8467589/pexels-photo-8467589.jpeg",
+  "likes": 10000
+}
