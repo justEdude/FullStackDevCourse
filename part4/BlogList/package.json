@@ -4,7 +4,7 @@
   "description": "Blog List application",
   "main": "index.js",
   "scripts": {
-    "git:update": " cd ../.. && git add part4/BlogList && git commit -m \"morgan refactored once again (now logs error messages and status), logger now logs request body (temporary until morgans body logger gets prettified), all changes tested, EXERCISES 4.1 - 4.2 ARE NOW CONCLUDED\" && git push",
+    "git:update": " cd ../.. && git add part4/BlogList && git commit -m \"EXERCISES 4.3.-4.7 STARTED, morgan now succesfully logs colors, morgan now cleanly logs the request body and error messages, logger no longer logs request body\" && git push",
     "start": "node index.js",
     "test": "echo \"Error: no test specified\" && exit 1",
     "dev": "node --watch index.js",
@@ -15,9 +15,9 @@
   "author": "Danton",
   "license": "MIT",
   "dependencies": {
+    "chalk": "^4.1.2",
     "dotenv": "^18.0.9",
     "express": "^5.2.1",
-    "jq": "^1.7.2",
     "mongodb": "^7.6.0",
     "mongoose": "^9.10.2",
     "morgan": "^1.12.0"

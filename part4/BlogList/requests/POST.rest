@@ -95,3 +95,14 @@ Content-Type: application/json
   "url": "https://images.pexels.com/photos/8467589/pexels-photo-8467589.jpeg",
   "likes": 10000
 }
+
+###
+POST http://localhost:3001/api/blogs
+Content-Type: application/json
+
+{
+  "title": "color working",
+  "author": "kaboompics",
+  "url": "https://images.pexels.com/photos/5717787/pexels-photo-5717787.jpeg",
+  "likes": 333
+}
