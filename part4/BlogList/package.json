@@ -4,9 +4,9 @@
   "description": "Blog List application",
   "main": "index.js",
   "scripts": {
-    "git:update": " cd ../.. && git add part4/BlogList && git commit -m \"EXERCISES 4.3.-4.7 STARTED, morgan now succesfully logs colors, morgan now cleanly logs the request body and error messages, logger no longer logs request body\" && git push",
+    "git:update": " cd ../.. && git add part4/BlogList && git commit -m \"list_helper created, test folder created, helper.test.js created, Exercise 4.3 concluded\" && git push",
     "start": "node index.js",
-    "test": "echo \"Error: no test specified\" && exit 1",
+    "test": "node --test",
     "dev": "node --watch index.js",
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
